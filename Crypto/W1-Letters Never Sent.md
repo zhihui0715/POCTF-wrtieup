@@ -105,6 +105,18 @@ No-code option: [dcode.fr Beaufort cipher](https://www.dcode.fr/beaufort-cipher)
 
 ---
 
+## 5 · Result
+
+Running the script with `k = 'TRANCE'` prints the flag:
+
+![Terminal output|700](W1-letters%20never%20sent_result.png)
+
+```
+POCTF{2.1511.RNBFXGADVX6YJ4Q3.OAOBZMZAJYJXPKCA4BMAL73OKZ}
+```
+
+---
+
 ## 🚩 Flag
 
 > [!check] Solved
