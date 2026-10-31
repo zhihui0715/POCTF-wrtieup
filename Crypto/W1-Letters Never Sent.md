@@ -19,13 +19,13 @@ tags:
 
 *Challenge page*
 
-![[W1-letters never sent_1.png|700]]
+![Challenge page|700](W1-letters%20never%20sent_1.png)
 
 <br>
 
 *The letter and ciphertext*
 
-![[W1-letters never sent_2.png|700]]
+![The letter and ciphertext|700](W1-letters%20never%20sent_2.png)
 
 <br>
 
