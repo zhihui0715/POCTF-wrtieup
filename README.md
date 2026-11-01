@@ -16,3 +16,4 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 2 | Exploitation | [Thirty-Two Steps Down](Exploitation/W2-Thirty-Two%20Steps%20Down.md) | 300 |
 | 3 | Exploitation | [The Sandglass](Exploitation/W3-The%20Sandglass.md) | 200 |
 | 4 | Exploitation | [A Few Seconds Either Way](Exploitation/W4-A%20Few%20Seconds%20Either%20Way.md) | 133 |
+| 1 | Forensics | [Everything Left Open](Forensics/W1-Everything%20Left%20Open.md) | 67 |
