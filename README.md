@@ -25,3 +25,4 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 3 | Forensics | [What Goes Unwritten](Forensics/W3-What%20Goes%20Unwritten.md) | 120 |
 | 4 | Forensics | [A Quiet Home](Forensics/W4-A%20Quiet%20Home.md) | 137 |
 | 5 | Forensics | [Archaeology of Mistakes](Forensics/W5-Archaeology%20of%20Mistakes.md) | 100 |
+| 6 | Forensics | [The Apparatus, Ectograph](Forensics/W6-The%20Apparatus%20Ectograph.md) | 141 |
