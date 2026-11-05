@@ -27,4 +27,5 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 5 | Forensics | [Archaeology of Mistakes](Forensics/W5-Archaeology%20of%20Mistakes.md) | 100 |
 | 6 | Forensics | [The Apparatus, Ectograph](Forensics/W6-The%20Apparatus%20Ectograph.md) | 141 |
 | 2 | Game Hacking | [Leap of Faith](Game%20Hacking/W2-Leap%20of%20Faith.md) | 87 |
+| 4 | Game Hacking | [Health Is a Social Construct](Game%20Hacking/W4-Health%20Is%20a%20Social%20Construct.md) | 138 |
 | 5 | Game Hacking | [The House Always Misses](Game%20Hacking/W5-The%20House%20Always%20Misses.md) | 100 |
