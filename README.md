@@ -26,3 +26,4 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 4 | Forensics | [A Quiet Home](Forensics/W4-A%20Quiet%20Home.md) | 137 |
 | 5 | Forensics | [Archaeology of Mistakes](Forensics/W5-Archaeology%20of%20Mistakes.md) | 100 |
 | 6 | Forensics | [The Apparatus, Ectograph](Forensics/W6-The%20Apparatus%20Ectograph.md) | 141 |
+| 2 | Game Hacking | [Leap of Faith](Game%20Hacking/W2-Leap%20of%20Faith.md) | 87 |
