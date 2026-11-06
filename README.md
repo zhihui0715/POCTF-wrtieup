@@ -31,3 +31,4 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 5 | Game Hacking | [The House Always Misses](Game%20Hacking/W5-The%20House%20Always%20Misses.md) | 100 |
 | 1 | Miscellaneous | [The Apparatus, Invocation](Miscellaneous/W1-The%20Apparatus%20Invocation.md) | 101 |
 | 2 | Miscellaneous | [Frequency and Consequence](Miscellaneous/W2-Frequency%20and%20Consequence.md) | 121 |
+| 3 | Miscellaneous | [Columns of Holes](Miscellaneous/W3-Columns%20of%20Holes.md) | 127 |
