@@ -33,4 +33,5 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 2 | Miscellaneous | [Frequency and Consequence](Miscellaneous/W2-Frequency%20and%20Consequence.md) | 121 |
 | 3 | Miscellaneous | [Columns of Holes](Miscellaneous/W3-Columns%20of%20Holes.md) | 127 |
 | 4 | Miscellaneous | [A Peculiar Game](Miscellaneous/W4-A%20Peculiar%20Game.md) | 137 |
+| 5 | Miscellaneous | [Conditional Existence](Miscellaneous/W5-Conditional%20Existence.md) | 162 |
 | 6 | Miscellaneous | [The Tower of Babel](Miscellaneous/W6-The%20Tower%20of%20Babel.md) | 141 |
