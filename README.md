@@ -38,3 +38,4 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 4 | Miscellaneous | [A Peculiar Game](Miscellaneous/W4-A%20Peculiar%20Game.md) | 137 |
 | 5 | Miscellaneous | [Conditional Existence](Miscellaneous/W5-Conditional%20Existence.md) | 162 |
 | 6 | Miscellaneous | [The Tower of Babel](Miscellaneous/W6-The%20Tower%20of%20Babel.md) | 141 |
+| 7 | Miscellaneous | [Leave No Trace](Miscellaneous/W7-Leave%20No%20Trace.md) | 140 |
