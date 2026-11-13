@@ -40,4 +40,5 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 6 | Miscellaneous | [The Tower of Babel](Miscellaneous/W6-The%20Tower%20of%20Babel.md) | 141 |
 | 7 | Miscellaneous | [Leave No Trace](Miscellaneous/W7-Leave%20No%20Trace.md) | 140 |
 | 2 | Open Source Intelligence | [A Borrowed Name](Open%20Source%20Intelligence/W2-A%20Borrowed%20Name.md) | 102 |
+| 3 | Open Source Intelligence | [Strings Attached](Open%20Source%20Intelligence/W3-Strings%20Attached.md) | 102 |
 | 5 | Open Source Intelligence | [The Preserved Moment](Open%20Source%20Intelligence/W5-The%20Preserved%20Moment.md) | 100 |
