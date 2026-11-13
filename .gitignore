@@ -6,3 +6,6 @@ team.key
 Game Hacking/*/README.txt
 *.wav
 *.pdf
+*.sav
+*.pyc
+Reverse Engineering/README.txt
