@@ -9,3 +9,4 @@ Game Hacking/*/README.txt
 *.sav
 *.pyc
 Reverse Engineering/README.txt
+*.onnx
