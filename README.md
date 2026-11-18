@@ -15,6 +15,7 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 5 | Crypto | [Forty Measures Deep](Crypto/W5-Forty%20Measures%20Deep.md) | 100 |
 | 6 | Crypto | [Noise Below the Signal](Crypto/W6-Noise%20Below%20the%20Signal.md) | 141 |
 | 7 | Crypto | [The Notary's Seal](Crypto/W7-The%20Notary's%20Seal.md) | 135 |
+| 8 | Crypto | [The Cipher in the Stars](Crypto/W8-The%20Cipher%20in%20the%20Stars.md) | 141 |
 | 1 | Exploitation | [Read Me My Fortune](Exploitation/W1-Read%20Me%20My%20Fortune.md) | 200 |
 | 2 | Exploitation | [Thirty-Two Steps Down](Exploitation/W2-Thirty-Two%20Steps%20Down.md) | 300 |
 | 3 | Exploitation | [The Sandglass](Exploitation/W3-The%20Sandglass.md) | 200 |

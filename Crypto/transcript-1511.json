@@ -1,0 +1,8073 @@
+{
+  "photon_records": [
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 0,
+      "announcement_id": 1
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 3
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "+",
+      "receiver_outcome": 1,
+      "announcement_id": 2
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 1,
+      "announcement_id": 0
+    },
+    {
+      "receiver_basis": "x",
+      "receiver_outcome": 0,
+      "announcement_id": 0
+    }
+  ],
+  "pair_definitions": [
+    [
+      [
+        "+",
+        0
+      ],
+      [
+        "x",
+        0
+      ]
+    ],
+    [
+      [
+        "+",
+        0
+      ],
+      [
+        "x",
+        1
+      ]
+    ],
+    [
+      [
+        "+",
+        1
+      ],
+      [
+        "x",
+        0
+      ]
+    ],
+    [
+      [
+        "+",
+        1
+      ],
+      [
+        "x",
+        1
+      ]
+    ]
+  ],
+  "parity_check_rows": [
+    [
+      38,
+      44,
+      101,
+      109,
+      164,
+      196
+    ],
+    [
+      60,
+      97,
+      127,
+      177,
+      217,
+      226
+    ],
+    [
+      79,
+      103,
+      194,
+      198,
+      223,
+      239
+    ],
+    [
+      15,
+      25,
+      79,
+      112,
+      113,
+      125
+    ],
+    [
+      7,
+      16,
+      40,
+      86,
+      134,
+      240
+    ],
+    [
+      16,
+      20,
+      156,
+      228,
+      241,
+      244
+    ],
+    [
+      1,
+      54,
+      64,
+      174,
+      184,
+      195
+    ],
+    [
+      61,
+      140,
+      142,
+      218,
+      230,
+      243
+    ],
+    [
+      4,
+      70,
+      76,
+      121,
+      151,
+      161
+    ],
+    [
+      10,
+      45,
+      123,
+      124,
+      201,
+      210
+    ],
+    [
+      40,
+      115,
+      141,
+      177,
+      189,
+      225
+    ],
+    [
+      110,
+      118,
+      123,
+      131,
+      181,
+      204
+    ],
+    [
+      48,
+      49,
+      162,
+      203,
+      209,
+      218
+    ],
+    [
+      74,
+      121,
+      136,
+      184,
+      225,
+      226
+    ],
+    [
+      48,
+      55,
+      102,
+      111,
+      183,
+      203
+    ],
+    [
+      12,
+      14,
+      22,
+      40,
+      116,
+      155
+    ],
+    [
+      21,
+      23,
+      34,
+      52,
+      61,
+      82
+    ],
+    [
+      24,
+      77,
+      92,
+      139,
+      143,
+      235
+    ],
+    [
+      78,
+      133,
+      160,
+      222,
+      233,
+      251
+    ],
+    [
+      24,
+      49,
+      65,
+      69,
+      144,
+      151
+    ],
+    [
+      36,
+      72,
+      119,
+      153,
+      212,
+      215
+    ],
+    [
+      1,
+      117,
+      197,
+      217,
+      223,
+      227
+    ],
+    [
+      19,
+      27,
+      71,
+      85,
+      115,
+      175
+    ],
+    [
+      216,
+      234,
+      246,
+      247,
+      249,
+      250
+    ],
+    [
+      107,
+      108,
+      137,
+      206,
+      234,
+      235
+    ],
+    [
+      35,
+      90,
+      125,
+      134,
+      154,
+      171
+    ],
+    [
+      59,
+      61,
+      73,
+      106,
+      125,
+      142
+    ],
+    [
+      94,
+      100,
+      123,
+      126,
+      172,
+      212
+    ],
+    [
+      106,
+      122,
+      128,
+      240,
+      241,
+      248
+    ],
+    [
+      42,
+      121,
+      124,
+      195,
+      227,
+      229
+    ],
+    [
+      17,
+      251,
+      252,
+      253,
+      254,
+      255
+    ],
+    [
+      9,
+      63,
+      104,
+      109,
+      120,
+      141
+    ],
+    [
+      57,
+      77,
+      174,
+      181,
+      243,
+      248
+    ],
+    [
+      23,
+      35,
+      36,
+      68,
+      157,
+      158
+    ],
+    [
+      3,
+      26,
+      67,
+      81,
+      98,
+      177
+    ],
+    [
+      39,
+      44,
+      114,
+      167,
+      185,
+      197
+    ],
+    [
+      24,
+      26,
+      29,
+      64,
+      89,
+      93
+    ],
+    [
+      230,
+      243,
+      250,
+      253,
+      254,
+      255
+    ],
+    [
+      11,
+      214,
+      237,
+      247,
+      249,
+      250
+    ],
+    [
+      18,
+      62,
+      175,
+      201,
+      235,
+      244
+    ],
+    [
+      66,
+      85,
+      160,
+      223,
+      236,
+      242
+    ],
+    [
+      8,
+      68,
+      98,
+      100,
+      138,
+      173
+    ],
+    [
+      173,
+      186,
+      208,
+      216,
+      232,
+      242
+    ],
+    [
+      105,
+      108,
+      187,
+      190,
+      192,
+      200
+    ],
+    [
+      38,
+      172,
+      191,
+      239,
+      247,
+      252
+    ],
+    [
+      15,
+      107,
+      118,
+      162,
+      189,
+      212
+    ],
+    [
+      21,
+      42,
+      67,
+      85,
+      194,
+      233
+    ],
+    [
+      52,
+      86,
+      94,
+      137,
+      141,
+      176
+    ],
+    [
+      28,
+      30,
+      53,
+      76,
+      110,
+      176
+    ],
+    [
+      15,
+      84,
+      112,
+      113,
+      138,
+      194
+    ],
+    [
+      8,
+      37,
+      78,
+      128,
+      143,
+      157
+    ],
+    [
+      22,
+      30,
+      33,
+      83,
+      87,
+      130
+    ],
+    [
+      0,
+      27,
+      59,
+      163,
+      167,
+      178
+    ],
+    [
+      63,
+      209,
+      215,
+      230,
+      231,
+      232
+    ],
+    [
+      41,
+      176,
+      180,
+      181,
+      204,
+      221
+    ],
+    [
+      20,
+      58,
+      129,
+      169,
+      198,
+      232
+    ],
+    [
+      53,
+      94,
+      196,
+      205,
+      221,
+      234
+    ],
+    [
+      20,
+      31,
+      60,
+      103,
+      107,
+      159
+    ],
+    [
+      18,
+      170,
+      190,
+      245,
+      248,
+      251
+    ],
+    [
+      56,
+      60,
+      62,
+      65,
+      67,
+      122
+    ],
+    [
+      83,
+      100,
+      152,
+      156,
+      168,
+      205
+    ],
+    [
+      114,
+      187,
+      220,
+      225,
+      253,
+      255
+    ],
+    [
+      1,
+      11,
+      28,
+      151,
+      166,
+      205
+    ],
+    [
+      23,
+      49,
+      99,
+      122,
+      129,
+      178
+    ],
+    [
+      84,
+      131,
+      161,
+      206,
+      211,
+      215
+    ],
+    [
+      6,
+      41,
+      108,
+      170,
+      173,
+      180
+    ],
+    [
+      2,
+      30,
+      68,
+      135,
+      146,
+      199
+    ],
+    [
+      46,
+      148,
+      152,
+      158,
+      221,
+      231
+    ],
+    [
+      29,
+      47,
+      97,
+      174,
+      192,
+      214
+    ],
+    [
+      7,
+      106,
+      145,
+      236,
+      239,
+      242
+    ],
+    [
+      43,
+      54,
+      79,
+      117,
+      120,
+      168
+    ],
+    [
+      14,
+      39,
+      47,
+      50,
+      57,
+      73
+    ],
+    [
+      2,
+      52,
+      77,
+      118,
+      140,
+      171
+    ],
+    [
+      51,
+      72,
+      95,
+      110,
+      135,
+      147
+    ],
+    [
+      25,
+      58,
+      69,
+      199,
+      207,
+      228
+    ],
+    [
+      3,
+      13,
+      32,
+      93,
+      126,
+      147
+    ],
+    [
+      132,
+      167,
+      183,
+      207,
+      213,
+      222
+    ],
+    [
+      70,
+      126,
+      169,
+      178,
+      193,
+      213
+    ],
+    [
+      8,
+      63,
+      189,
+      201,
+      228,
+      229
+    ],
+    [
+      50,
+      144,
+      159,
+      191,
+      208,
+      210
+    ],
+    [
+      47,
+      91,
+      133,
+      216,
+      227,
+      245
+    ],
+    [
+      33,
+      134,
+      160,
+      164,
+      170,
+      188
+    ],
+    [
+      55,
+      71,
+      111,
+      142,
+      150,
+      166
+    ],
+    [
+      26,
+      55,
+      193,
+      196,
+      224,
+      238
+    ],
+    [
+      17,
+      58,
+      82,
+      101,
+      133,
+      152
+    ],
+    [
+      90,
+      92,
+      97,
+      117,
+      148,
+      149
+    ],
+    [
+      2,
+      10,
+      12,
+      18,
+      27,
+      42
+    ],
+    [
+      36,
+      37,
+      43,
+      50,
+      105,
+      114
+    ],
+    [
+      7,
+      32,
+      96,
+      99,
+      148,
+      182
+    ],
+    [
+      10,
+      71,
+      74,
+      75,
+      93,
+      113
+    ],
+    [
+      5,
+      19,
+      54,
+      84,
+      104,
+      165
+    ],
+    [
+      91,
+      92,
+      188,
+      207,
+      238,
+      241
+    ],
+    [
+      37,
+      39,
+      66,
+      119,
+      132,
+      163
+    ],
+    [
+      6,
+      44,
+      59,
+      80,
+      102,
+      187
+    ],
+    [
+      17,
+      33,
+      150,
+      186,
+      204,
+      214
+    ],
+    [
+      4,
+      65,
+      75,
+      99,
+      153,
+      159
+    ],
+    [
+      3,
+      56,
+      57,
+      74,
+      155,
+      185
+    ],
+    [
+      89,
+      90,
+      95,
+      183,
+      245,
+      246
+    ],
+    [
+      76,
+      86,
+      116,
+      128,
+      139,
+      161
+    ],
+    [
+      48,
+      64,
+      91,
+      190,
+      202,
+      244
+    ],
+    [
+      62,
+      83,
+      143,
+      172,
+      210,
+      219
+    ],
+    [
+      13,
+      19,
+      28,
+      34,
+      104,
+      132
+    ],
+    [
+      29,
+      135,
+      154,
+      155,
+      162,
+      163
+    ],
+    [
+      16,
+      51,
+      66,
+      88,
+      208,
+      238
+    ],
+    [
+      4,
+      145,
+      146,
+      182,
+      185,
+      195
+    ],
+    [
+      0,
+      45,
+      46,
+      75,
+      96,
+      164
+    ],
+    [
+      5,
+      35,
+      69,
+      81,
+      156,
+      179
+    ],
+    [
+      46,
+      89,
+      120,
+      140,
+      165,
+      180
+    ],
+    [
+      14,
+      22,
+      32,
+      150,
+      182,
+      188
+    ],
+    [
+      31,
+      43,
+      78,
+      103,
+      136,
+      175
+    ],
+    [
+      168,
+      211,
+      219,
+      237,
+      246,
+      249
+    ],
+    [
+      11,
+      38,
+      96,
+      105,
+      149,
+      237
+    ],
+    [
+      81,
+      112,
+      146,
+      169,
+      193,
+      236
+    ],
+    [
+      13,
+      45,
+      124,
+      166,
+      224,
+      231
+    ],
+    [
+      53,
+      82,
+      137,
+      144,
+      153,
+      158
+    ],
+    [
+      73,
+      80,
+      88,
+      109,
+      131,
+      149
+    ],
+    [
+      51,
+      127,
+      165,
+      199,
+      200,
+      202
+    ],
+    [
+      5,
+      72,
+      139,
+      200,
+      211,
+      233
+    ],
+    [
+      9,
+      25,
+      41,
+      101,
+      184,
+      213
+    ],
+    [
+      0,
+      111,
+      147,
+      157,
+      202,
+      220
+    ],
+    [
+      12,
+      31,
+      115,
+      116,
+      119,
+      130
+    ],
+    [
+      34,
+      179,
+      192,
+      218,
+      220,
+      222
+    ],
+    [
+      9,
+      87,
+      129,
+      145,
+      179,
+      209
+    ],
+    [
+      70,
+      80,
+      98,
+      186,
+      191,
+      226
+    ],
+    [
+      21,
+      56,
+      102,
+      127,
+      136,
+      138
+    ],
+    [
+      87,
+      88,
+      130,
+      154,
+      206,
+      219
+    ],
+    [
+      198,
+      217,
+      229,
+      240,
+      252,
+      254
+    ],
+    [
+      6,
+      95,
+      171,
+      197,
+      203,
+      224
+    ]
+  ],
+  "syndrome_hex": "8b4112170b8f41acb1e334362d5b92ce"
+}

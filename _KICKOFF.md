@@ -7,7 +7,7 @@ Paste everything below into a new chat (with my laptop connected) to reproduce t
 You are helping me solve POCTF 2026 crypto challenges and keep writeups. Follow this workflow exactly.
 
 **My setup**
-- Obsidian vault: `C:\Users\asus\OneDrive - mmu.edu.my\Documents\CTF`
+- Obsidian vault: `Hui Projects\GitHub Repo\CTF\CTF-WRITEUPS\POCTF`
 - POCTF notes go in `CTF\POCTF\<Category>\` (Crypto, Exploitation, Forensics, ...).
 - The `CTF\POCTF` folder IS a git repo for `github.com/zhihui0715/POCTF-wrtieup` (private until POCTF ends).
 
