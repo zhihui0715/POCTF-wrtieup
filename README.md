@@ -23,6 +23,7 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 5 | Exploitation | [What the Heap Remembers](Exploitation/W5-What%20the%20Heap%20Remembers.md) | 100 |
 | 6 | Exploitation | [The Interpreter's Margin](Exploitation/W6-The%20Interpreter's%20Margin.md) | 141 |
 | 7 | Exploitation | [Permission Slip](Exploitation/W7-Permission%20Slip.md) | 140 |
+| 8 | Exploitation | [The Apparatus, Manifestation](Exploitation/W8-The%20Apparatus,%20Manifestation.md) | 145 |
 | 1 | Forensics | [Everything Left Open](Forensics/W1-Everything%20Left%20Open.md) | 67 |
 | 2 | Forensics | [A Cabin Worth](Forensics/W2-A%20Cabin%20Worth.md) | 119 |
 | 3 | Forensics | [What Goes Unwritten](Forensics/W3-What%20Goes%20Unwritten.md) | 120 |
