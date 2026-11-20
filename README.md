@@ -42,6 +42,7 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 5 | Miscellaneous | [Conditional Existence](Miscellaneous/W5-Conditional%20Existence.md) | 162 |
 | 6 | Miscellaneous | [The Tower of Babel](Miscellaneous/W6-The%20Tower%20of%20Babel.md) | 141 |
 | 7 | Miscellaneous | [Leave No Trace](Miscellaneous/W7-Leave%20No%20Trace.md) | 140 |
+| 8 | Miscellaneous | [The Ancient Instruction](Miscellaneous/W8-The%20Ancient%20Instruction.md) | 141 |
 | 1 | Open Source Intelligence | [Where the Light Fails to Fall](Open%20Source%20Intelligence/W1-Where%20the%20Light%20Fails%20to%20Fall.md) | 123 |
 | 2 | Open Source Intelligence | [A Borrowed Name](Open%20Source%20Intelligence/W2-A%20Borrowed%20Name.md) | 102 |
 | 3 | Open Source Intelligence | [Strings Attached](Open%20Source%20Intelligence/W3-Strings%20Attached.md) | 102 |
