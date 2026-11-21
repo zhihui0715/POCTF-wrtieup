@@ -52,4 +52,5 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 1 | Steganography | [The Invisible Text](Steganography/W1-The%20Invisible%20Text.md) | 113 |
 | 2 | Steganography | [Commit to Memory](Steganography/W2-Commit%20to%20Memory.md) | 128 |
 | 3 | Steganography | [The Apparatus, The Rapping](Steganography/W3-The%20Apparatus,%20The%20Rapping.md) | 120 |
+| 4 | Steganography | [Velocity](Steganography/W4-Velocity.md) | 137 |
 | 5 | Steganography | [The Hidden Path](Steganography/W5-The%20Hidden%20Path.md) | 100 |
