@@ -55,3 +55,4 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 4 | Steganography | [Velocity](Steganography/W4-Velocity.md) | 137 |
 | 5 | Steganography | [The Hidden Path](Steganography/W5-The%20Hidden%20Path.md) | 100 |
 | 7 | Steganography | [The Geometry of Secrets](Steganography/W7-The%20Geometry%20of%20Secrets.md) | 140 |
+| 8 | Steganography | [The Pattern Language](Steganography/W8-The%20Pattern%20Language.md) | 141 |
