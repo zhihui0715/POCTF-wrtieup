@@ -96,7 +96,7 @@ Subtract the left-edge height from the right-edge height:
 | 15 | 66.8 | 20 | 10 | `a` |
 | 16 | 52.8 | 6 | 3 | `3` |
 
-Every difference is even, and every value lands in 0 to 15. That's one hex nibble per glyph at **2 pt per step**. 16 glyphs × 4 bits = 64 bits, which matches the 16-hex-char nonce format from other POCTF challenges.
+Every difference is even, and every value lands in 0 to 15. That's one hex nibble per glyph at **2 pt per step**. 16 glyphs × 4 bits = 64 bits, which matches the 16-hex-char nonce inside full POCTF flags.
 
 > [!success] Sanity check
 > Glyph #11 has a difference of exactly 0, so its right edge matches its left edge. That confirms the left edge is the baseline, not the roof peak.
@@ -132,8 +132,10 @@ $ python3 solve.py specimen-1511.pdf
 ## 🚩 Flag
 
 > [!check] Solved
-> `POCTF{356c2d75be0f38a3}`
-> (the submit box also takes the raw nonce `356c2d75be0f38a3`)
+> Raw nonce: `356c2d75be0f38a3`
+
+> [!warning] Submit the raw nonce
+> `POCTF{356c2d75be0f38a3}` is rejected. A full POCTF flag has more parts than the nonce (score, team ID, nonce, check code), so you can't build it by wrapping the nonce. Paste the 16 hex chars on their own.
 
 ---
 
@@ -144,4 +146,5 @@ $ python3 solve.py specimen-1511.pdf
 > - `/ASCII85Decode /FlateDecode` filters undo in that order: `base64.a85decode(..., adobe=True)` then `zlib.decompress`.
 > - Find what stays constant first (here, the 46.8 pt left edge). The value that changes against it is the data.
 > - Even steps and a 0 to 15 range point straight to hex nibbles.
+> - When a challenge only hides the nonce, submit it raw. Don't wrap it in `POCTF{}`.
 > - Related: [[W3-Columns of Holes]] (data hidden in layout, not text)
