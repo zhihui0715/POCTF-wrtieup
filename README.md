@@ -57,4 +57,5 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 6 | Steganography | [The Wrong Channel](Steganography/W6-The%20Wrong%20Channel.md) | 141 |
 | 7 | Steganography | [The Geometry of Secrets](Steganography/W7-The%20Geometry%20of%20Secrets.md) | 140 |
 | 8 | Steganography | [The Pattern Language](Steganography/W8-The%20Pattern%20Language.md) | 141 |
+| 1 | Web | [The Shape of Query](Web/W1-The%20Shape%20of%20Query.md) | 97 |
 | 2 | Web | [Poisoned Well](Web/W2-Poisoned%20Well.md) | 95 |
