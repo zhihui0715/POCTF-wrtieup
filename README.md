@@ -59,4 +59,5 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 8 | Steganography | [The Pattern Language](Steganography/W8-The%20Pattern%20Language.md) | 141 |
 | 1 | Web | [The Shape of Query](Web/W1-The%20Shape%20of%20Query.md) | 97 |
 | 2 | Web | [Poisoned Well](Web/W2-Poisoned%20Well.md) | 95 |
+| 3 | Web | [No Structure Required](Web/W3-No%20Structure%20Required.md) | 109 |
 | 5 | Web | [The Apparatus, Levitation](Web/W5-The%20Apparatus,%20Levitation.md) | 100 |
