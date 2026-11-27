@@ -64,3 +64,4 @@ My writeups for [POCTF 2026](https://pointeroverflowctf.com/), written in Obsidi
 | 5 | Web | [The Apparatus, Levitation](Web/W5-The%20Apparatus,%20Levitation.md) | 100 |
 | 6 | Web | [The Interior Route](Web/W6-The%20Interior%20Route.md) | 141 |
 | 7 | Web | [Between the Lines](Web/W7-Between%20the%20Lines.md) | 139 |
+| 8 | Web | [The State of Trust](Web/W8-The%20State%20of%20Trust.md) | 141 |
